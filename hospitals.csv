@@ -1,0 +1,14 @@
+hospital_name,zone,type,lat,lon
+KEM Hospital,Central Mumbai,Public,19.0017,72.8418
+Sion Hospital,Central Mumbai,Public,19.0369,72.8583
+Nair Hospital,South Mumbai,Public,18.9742,72.822
+JJ Hospital,South Mumbai,Public,18.9628,72.8336
+Cooper Hospital,Western Suburbs,Public,19.1084,72.8358
+Lilavati Hospital,Western Suburbs,Private,19.051,72.8293
+Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,19.1311,72.8249
+P. D. Hinduja Hospital,Central Mumbai,Private,19.0331,72.839
+Nanavati Max Super Speciality Hospital,Western Suburbs,Private,19.0957,72.8403
+Breach Candy Hospital,South Mumbai,Private,18.9726,72.8044
+Jaslok Hospital,South Mumbai,Private,18.9716,72.8095
+Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,19.1212,72.9168
+Fortis Hospital Mulund,Eastern Suburbs,Private,19.1654,72.9314

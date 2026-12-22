@@ -1,0 +1,313 @@
+area_name,origin_zone,hospital_name,hospital_zone,hospital_type,est_road_km,peak_time_min,midnight_time_min
+Colaba,South Mumbai,KEM Hospital,Central Mumbai,Public,14.98,63.1,27.0
+Colaba,South Mumbai,Sion Hospital,Central Mumbai,Public,19.91,71.4,32.6
+Colaba,South Mumbai,Nair Hospital,South Mumbai,Public,10.6,42.7,19.0
+Colaba,South Mumbai,JJ Hospital,South Mumbai,Public,8.41,33.5,15.1
+Colaba,South Mumbai,Cooper Hospital,Western Suburbs,Public,28.93,118.6,46.9
+Colaba,South Mumbai,Lilavati Hospital,Western Suburbs,Private,21.86,89.8,36.3
+Colaba,South Mumbai,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,34.8,148.8,54.4
+Colaba,South Mumbai,P. D. Hinduja Hospital,Central Mumbai,Private,19.68,76.6,36.0
+Colaba,South Mumbai,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,29.96,119.0,54.8
+Colaba,South Mumbai,Breach Candy Hospital,South Mumbai,Private,9.58,33.6,16.7
+Colaba,South Mumbai,Jaslok Hospital,South Mumbai,Private,10.08,36.0,17.7
+Colaba,South Mumbai,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,37.04,138.6,60.9
+Colaba,South Mumbai,Fortis Hospital Mulund,Eastern Suburbs,Private,43.66,155.1,67.2
+Marine Lines,South Mumbai,KEM Hospital,Central Mumbai,Public,9.12,34.3,17.9
+Marine Lines,South Mumbai,Sion Hospital,Central Mumbai,Public,14.38,57.2,27.1
+Marine Lines,South Mumbai,Nair Hospital,South Mumbai,Public,4.41,19.2,9.0
+Marine Lines,South Mumbai,JJ Hospital,South Mumbai,Public,3.21,14.0,6.9
+Marine Lines,South Mumbai,Cooper Hospital,Western Suburbs,Public,23.99,97.3,37.0
+Marine Lines,South Mumbai,Lilavati Hospital,Western Suburbs,Private,16.33,62.3,30.0
+Marine Lines,South Mumbai,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,28.75,118.9,49.4
+Marine Lines,South Mumbai,P. D. Hinduja Hospital,Central Mumbai,Private,14.24,52.8,24.3
+Marine Lines,South Mumbai,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,23.33,83.9,37.2
+Marine Lines,South Mumbai,Breach Candy Hospital,South Mumbai,Private,4.94,21.5,9.8
+Marine Lines,South Mumbai,Jaslok Hospital,South Mumbai,Private,4.48,19.1,8.1
+Marine Lines,South Mumbai,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,30.87,117.5,49.9
+Marine Lines,South Mumbai,Fortis Hospital Mulund,Eastern Suburbs,Private,36.2,121.8,60.7
+Girgaon,South Mumbai,KEM Hospital,Central Mumbai,Public,7.68,32.0,13.8
+Girgaon,South Mumbai,Sion Hospital,Central Mumbai,Public,13.32,50.1,21.4
+Girgaon,South Mumbai,Nair Hospital,South Mumbai,Public,3.01,13.6,5.9
+Girgaon,South Mumbai,JJ Hospital,South Mumbai,Public,2.56,12.2,6.1
+Girgaon,South Mumbai,Cooper Hospital,Western Suburbs,Public,22.33,84.0,35.6
+Girgaon,South Mumbai,Lilavati Hospital,Western Suburbs,Private,14.49,62.6,25.6
+Girgaon,South Mumbai,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,27.92,106.5,42.6
+Girgaon,South Mumbai,P. D. Hinduja Hospital,Central Mumbai,Private,12.66,53.9,21.1
+Girgaon,South Mumbai,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,21.87,83.9,38.8
+Girgaon,South Mumbai,Breach Candy Hospital,South Mumbai,Private,3.41,15.4,7.1
+Girgaon,South Mumbai,Jaslok Hospital,South Mumbai,Private,2.85,11.6,5.8
+Girgaon,South Mumbai,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,28.01,102.8,50.3
+Girgaon,South Mumbai,Fortis Hospital Mulund,Eastern Suburbs,Private,37.06,125.7,64.3
+Byculla,South Mumbai,KEM Hospital,Central Mumbai,Public,4.25,17.6,9.0
+Byculla,South Mumbai,Sion Hospital,Central Mumbai,Public,10.23,39.4,17.1
+Byculla,South Mumbai,Nair Hospital,South Mumbai,Public,1.59,8.7,4.2
+Byculla,South Mumbai,JJ Hospital,South Mumbai,Public,1.74,8.1,4.1
+Byculla,South Mumbai,Cooper Hospital,Western Suburbs,Public,20.72,83.6,38.7
+Byculla,South Mumbai,Lilavati Hospital,Western Suburbs,Private,11.87,43.0,22.6
+Byculla,South Mumbai,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,23.43,99.5,37.5
+Byculla,South Mumbai,P. D. Hinduja Hospital,Central Mumbai,Private,9.0,38.0,16.2
+Byculla,South Mumbai,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,18.24,74.6,28.9
+Byculla,South Mumbai,Breach Candy Hospital,South Mumbai,Private,4.06,17.5,8.0
+Byculla,South Mumbai,Jaslok Hospital,South Mumbai,Private,3.47,15.3,7.4
+Byculla,South Mumbai,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,26.24,93.6,44.6
+Byculla,South Mumbai,Fortis Hospital Mulund,Eastern Suburbs,Private,31.86,126.4,56.4
+Worli,South Mumbai,KEM Hospital,Central Mumbai,Public,4.11,17.2,8.6
+Worli,South Mumbai,Sion Hospital,Central Mumbai,Public,6.24,27.5,11.3
+Worli,South Mumbai,Nair Hospital,South Mumbai,Public,6.39,23.0,11.1
+Worli,South Mumbai,JJ Hospital,South Mumbai,Public,8.17,32.5,14.3
+Worli,South Mumbai,Cooper Hospital,Western Suburbs,Public,13.43,57.3,21.4
+Worli,South Mumbai,Lilavati Hospital,Western Suburbs,Private,5.28,22.4,9.6
+Worli,South Mumbai,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,17.58,73.2,32.7
+Worli,South Mumbai,P. D. Hinduja Hospital,Central Mumbai,Private,3.76,16.4,7.6
+Worli,South Mumbai,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,12.41,47.3,19.7
+Worli,South Mumbai,Breach Candy Hospital,South Mumbai,Private,6.75,26.5,12.8
+Worli,South Mumbai,Jaslok Hospital,South Mumbai,Private,7.3,29.3,14.2
+Worli,South Mumbai,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,20.82,78.3,37.0
+Worli,South Mumbai,Fortis Hospital Mulund,Eastern Suburbs,Private,26.69,90.3,45.3
+Lower Parel,South Mumbai,KEM Hospital,Central Mumbai,Public,2.25,10.6,5.5
+Lower Parel,South Mumbai,Sion Hospital,Central Mumbai,Public,7.97,29.6,13.2
+Lower Parel,South Mumbai,Nair Hospital,South Mumbai,Public,3.43,13.6,7.5
+Lower Parel,South Mumbai,JJ Hospital,South Mumbai,Public,4.93,20.7,9.7
+Lower Parel,South Mumbai,Cooper Hospital,Western Suburbs,Public,16.23,65.0,25.3
+Lower Parel,South Mumbai,Lilavati Hospital,Western Suburbs,Private,8.16,31.3,14.9
+Lower Parel,South Mumbai,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,20.23,71.5,31.1
+Lower Parel,South Mumbai,P. D. Hinduja Hospital,Central Mumbai,Private,5.92,23.1,11.9
+Lower Parel,South Mumbai,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,14.85,53.0,25.2
+Lower Parel,South Mumbai,Breach Candy Hospital,South Mumbai,Private,4.81,18.4,10.1
+Lower Parel,South Mumbai,Jaslok Hospital,South Mumbai,Private,4.47,18.0,8.2
+Lower Parel,South Mumbai,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,21.9,74.1,40.6
+Lower Parel,South Mumbai,Fortis Hospital Mulund,Eastern Suburbs,Private,28.48,102.5,46.0
+Dadar,Central Mumbai,KEM Hospital,Central Mumbai,Public,2.49,12.9,5.2
+Dadar,Central Mumbai,Sion Hospital,Central Mumbai,Public,3.15,14.3,6.5
+Dadar,Central Mumbai,Nair Hospital,South Mumbai,Public,7.44,29.1,13.5
+Dadar,Central Mumbai,JJ Hospital,South Mumbai,Public,8.88,37.0,15.3
+Dadar,Central Mumbai,Cooper Hospital,Western Suburbs,Public,13.33,56.2,22.3
+Dadar,Central Mumbai,Lilavati Hospital,Western Suburbs,Private,5.52,25.2,10.0
+Dadar,Central Mumbai,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,16.55,68.2,25.7
+Dadar,Central Mumbai,P. D. Hinduja Hospital,Central Mumbai,Private,2.75,14.1,6.3
+Dadar,Central Mumbai,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,11.46,43.5,18.7
+Dadar,Central Mumbai,Breach Candy Hospital,South Mumbai,Private,9.52,38.1,18.2
+Dadar,Central Mumbai,Jaslok Hospital,South Mumbai,Private,9.12,34.3,15.9
+Dadar,Central Mumbai,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,19.28,72.4,36.5
+Dadar,Central Mumbai,Fortis Hospital Mulund,Eastern Suburbs,Private,25.96,104.3,42.2
+Matunga,Central Mumbai,KEM Hospital,Central Mumbai,Public,4.57,21.4,9.6
+Matunga,Central Mumbai,Sion Hospital,Central Mumbai,Public,1.36,7.6,3.8
+Matunga,Central Mumbai,Nair Hospital,South Mumbai,Public,9.45,35.3,17.9
+Matunga,Central Mumbai,JJ Hospital,South Mumbai,Public,10.39,42.3,18.4
+Matunga,Central Mumbai,Cooper Hospital,Western Suburbs,Public,12.92,49.6,24.5
+Matunga,Central Mumbai,Lilavati Hospital,Western Suburbs,Private,5.02,23.3,10.6
+Matunga,Central Mumbai,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,16.53,65.6,29.8
+Matunga,Central Mumbai,P. D. Hinduja Hospital,Central Mumbai,Private,2.5,11.9,5.6
+Matunga,Central Mumbai,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,9.87,45.5,16.3
+Matunga,Central Mumbai,Breach Candy Hospital,South Mumbai,Private,11.47,43.8,18.8
+Matunga,Central Mumbai,Jaslok Hospital,South Mumbai,Private,10.75,44.7,20.5
+Matunga,Central Mumbai,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,16.17,58.3,26.1
+Matunga,Central Mumbai,Fortis Hospital Mulund,Eastern Suburbs,Private,24.16,85.8,43.3
+Sion,Central Mumbai,KEM Hospital,Central Mumbai,Public,6.79,30.9,11.9
+Sion,Central Mumbai,Sion Hospital,Central Mumbai,Public,1.26,7.4,3.5
+Sion,Central Mumbai,Nair Hospital,South Mumbai,Public,11.51,40.9,18.8
+Sion,Central Mumbai,JJ Hospital,South Mumbai,Public,13.45,48.4,21.6
+Sion,Central Mumbai,Cooper Hospital,Western Suburbs,Public,10.0,39.8,18.3
+Sion,Central Mumbai,Lilavati Hospital,Western Suburbs,Private,5.19,21.6,9.3
+Sion,Central Mumbai,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,14.71,63.6,24.0
+Sion,Central Mumbai,P. D. Hinduja Hospital,Central Mumbai,Private,3.64,15.3,7.0
+Sion,Central Mumbai,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,8.26,32.8,15.0
+Sion,Central Mumbai,Breach Candy Hospital,South Mumbai,Private,13.26,47.9,24.3
+Sion,Central Mumbai,Jaslok Hospital,South Mumbai,Private,12.56,51.4,22.7
+Sion,Central Mumbai,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,14.45,51.7,26.1
+Sion,Central Mumbai,Fortis Hospital Mulund,Eastern Suburbs,Private,21.0,83.0,32.3
+Dharavi,Central Mumbai,KEM Hospital,Central Mumbai,Public,5.94,23.1,12.0
+Dharavi,Central Mumbai,Sion Hospital,Central Mumbai,Public,1.22,7.5,3.3
+Dharavi,Central Mumbai,Nair Hospital,South Mumbai,Public,10.46,44.0,18.7
+Dharavi,Central Mumbai,JJ Hospital,South Mumbai,Public,12.16,48.5,20.8
+Dharavi,Central Mumbai,Cooper Hospital,Western Suburbs,Public,10.47,44.8,18.2
+Dharavi,Central Mumbai,Lilavati Hospital,Western Suburbs,Private,3.38,15.2,7.6
+Dharavi,Central Mumbai,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,14.76,60.1,24.4
+Dharavi,Central Mumbai,P. D. Hinduja Hospital,Central Mumbai,Private,2.05,10.0,4.9
+Dharavi,Central Mumbai,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,8.09,33.2,15.1
+Dharavi,Central Mumbai,Breach Candy Hospital,South Mumbai,Private,11.87,42.7,19.9
+Dharavi,Central Mumbai,Jaslok Hospital,South Mumbai,Private,11.61,46.5,20.7
+Dharavi,Central Mumbai,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,15.18,62.1,28.3
+Dharavi,Central Mumbai,Fortis Hospital Mulund,Eastern Suburbs,Private,21.81,77.1,35.6
+Kurla,Central Mumbai,KEM Hospital,Central Mumbai,Public,12.4,48.6,22.5
+Kurla,Central Mumbai,Sion Hospital,Central Mumbai,Public,6.17,28.9,12.0
+Kurla,Central Mumbai,Nair Hospital,South Mumbai,Public,16.75,62.4,27.8
+Kurla,Central Mumbai,JJ Hospital,South Mumbai,Public,17.65,67.5,32.0
+Kurla,Central Mumbai,Cooper Hospital,Western Suburbs,Public,8.17,31.9,14.0
+Kurla,Central Mumbai,Lilavati Hospital,Western Suburbs,Private,7.55,35.3,13.7
+Kurla,Central Mumbai,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,11.86,51.0,19.5
+Kurla,Central Mumbai,P. D. Hinduja Hospital,Central Mumbai,Private,8.46,33.5,16.1
+Kurla,Central Mumbai,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,6.34,30.5,12.4
+Kurla,Central Mumbai,Breach Candy Hospital,South Mumbai,Private,18.35,64.6,34.3
+Kurla,Central Mumbai,Jaslok Hospital,South Mumbai,Private,17.96,66.1,32.7
+Kurla,Central Mumbai,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,9.2,37.0,17.3
+Kurla,Central Mumbai,Fortis Hospital Mulund,Eastern Suburbs,Private,16.02,69.9,26.1
+Chembur,Central Mumbai,KEM Hospital,Central Mumbai,Public,11.58,50.8,20.6
+Chembur,Central Mumbai,Sion Hospital,Central Mumbai,Public,6.2,23.9,11.5
+Chembur,Central Mumbai,Nair Hospital,South Mumbai,Public,15.41,61.7,24.7
+Chembur,Central Mumbai,JJ Hospital,South Mumbai,Public,16.37,58.5,27.1
+Chembur,Central Mumbai,Cooper Hospital,Western Suburbs,Public,13.1,52.9,20.9
+Chembur,Central Mumbai,Lilavati Hospital,Western Suburbs,Private,10.51,42.8,17.8
+Chembur,Central Mumbai,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,15.99,61.0,27.2
+Chembur,Central Mumbai,P. D. Hinduja Hospital,Central Mumbai,Private,9.56,37.0,17.1
+Chembur,Central Mumbai,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,10.48,46.3,18.0
+Chembur,Central Mumbai,Breach Candy Hospital,South Mumbai,Private,18.63,69.9,30.9
+Chembur,Central Mumbai,Jaslok Hospital,South Mumbai,Private,17.28,71.5,30.9
+Chembur,Central Mumbai,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,10.36,42.9,18.2
+Chembur,Central Mumbai,Fortis Hospital Mulund,Eastern Suburbs,Private,16.89,69.8,27.8
+Bandra West,Western Suburbs,KEM Hospital,Central Mumbai,Public,9.05,42.1,16.5
+Bandra West,Western Suburbs,Sion Hospital,Central Mumbai,Public,5.34,23.9,10.7
+Bandra West,Western Suburbs,Nair Hospital,South Mumbai,Public,12.76,46.5,21.8
+Bandra West,Western Suburbs,JJ Hospital,South Mumbai,Public,14.84,54.1,24.3
+Bandra West,Western Suburbs,Cooper Hospital,Western Suburbs,Public,7.29,36.1,13.7
+Bandra West,Western Suburbs,Lilavati Hospital,Western Suburbs,Private,1.33,7.5,3.5
+Bandra West,Western Suburbs,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,10.66,43.5,18.6
+Bandra West,Western Suburbs,P. D. Hinduja Hospital,Central Mumbai,Private,4.25,20.4,8.8
+Bandra West,Western Suburbs,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,5.59,28.1,10.9
+Bandra West,Western Suburbs,Breach Candy Hospital,South Mumbai,Private,13.79,55.3,25.6
+Bandra West,Western Suburbs,Jaslok Hospital,South Mumbai,Private,13.47,57.5,22.8
+Bandra West,Western Suburbs,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,14.7,60.8,25.0
+Bandra West,Western Suburbs,Fortis Hospital Mulund,Eastern Suburbs,Private,20.42,79.1,37.4
+Santacruz West,Western Suburbs,KEM Hospital,Central Mumbai,Public,12.38,56.8,22.1
+Santacruz West,Western Suburbs,Sion Hospital,Central Mumbai,Public,7.55,33.4,13.1
+Santacruz West,Western Suburbs,Nair Hospital,South Mumbai,Public,16.44,60.9,26.4
+Santacruz West,Western Suburbs,JJ Hospital,South Mumbai,Public,17.77,75.8,33.7
+Santacruz West,Western Suburbs,Cooper Hospital,Western Suburbs,Public,3.63,15.7,7.6
+Santacruz West,Western Suburbs,Lilavati Hospital,Western Suburbs,Private,5.17,22.2,9.6
+Santacruz West,Western Suburbs,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,7.39,29.7,14.3
+Santacruz West,Western Suburbs,P. D. Hinduja Hospital,Central Mumbai,Private,7.31,33.8,14.4
+Santacruz West,Western Suburbs,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,1.85,9.9,4.7
+Santacruz West,Western Suburbs,Breach Candy Hospital,South Mumbai,Private,17.72,65.3,32.5
+Santacruz West,Western Suburbs,Jaslok Hospital,South Mumbai,Private,17.52,64.8,32.5
+Santacruz West,Western Suburbs,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,13.15,48.6,24.8
+Santacruz West,Western Suburbs,Fortis Hospital Mulund,Eastern Suburbs,Private,17.31,72.5,28.5
+Vile Parle West,Western Suburbs,KEM Hospital,Central Mumbai,Public,15.3,64.2,25.2
+Vile Parle West,Western Suburbs,Sion Hospital,Central Mumbai,Public,9.12,36.9,15.9
+Vile Parle West,Western Suburbs,Nair Hospital,South Mumbai,Public,18.21,66.9,29.0
+Vile Parle West,Western Suburbs,JJ Hospital,South Mumbai,Public,20.71,87.2,31.9
+Vile Parle West,Western Suburbs,Cooper Hospital,Western Suburbs,Public,1.9,10.5,4.6
+Vile Parle West,Western Suburbs,Lilavati Hospital,Western Suburbs,Private,7.41,32.6,13.9
+Vile Parle West,Western Suburbs,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,5.74,24.2,11.7
+Vile Parle West,Western Suburbs,P. D. Hinduja Hospital,Central Mumbai,Private,10.39,42.1,17.2
+Vile Parle West,Western Suburbs,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,0.76,5.6,2.7
+Vile Parle West,Western Suburbs,Breach Candy Hospital,South Mumbai,Private,20.75,84.4,33.0
+Vile Parle West,Western Suburbs,Jaslok Hospital,South Mumbai,Private,19.83,77.1,34.1
+Vile Parle West,Western Suburbs,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,11.08,47.8,18.2
+Vile Parle West,Western Suburbs,Fortis Hospital Mulund,Eastern Suburbs,Private,16.43,72.6,26.1
+Andheri West,Western Suburbs,KEM Hospital,Central Mumbai,Public,17.25,70.9,28.8
+Andheri West,Western Suburbs,Sion Hospital,Central Mumbai,Public,12.39,57.2,20.2
+Andheri West,Western Suburbs,Nair Hospital,South Mumbai,Public,21.38,88.1,34.1
+Andheri West,Western Suburbs,JJ Hospital,South Mumbai,Public,23.23,82.9,37.6
+Andheri West,Western Suburbs,Cooper Hospital,Western Suburbs,Public,2.21,12.7,4.8
+Andheri West,Western Suburbs,Lilavati Hospital,Western Suburbs,Private,10.14,41.7,18.0
+Andheri West,Western Suburbs,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,3.59,16.5,7.1
+Andheri West,Western Suburbs,P. D. Hinduja Hospital,Central Mumbai,Private,13.03,50.5,24.7
+Andheri West,Western Suburbs,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,3.6,16.5,7.6
+Andheri West,Western Suburbs,Breach Candy Hospital,South Mumbai,Private,23.07,89.5,38.7
+Andheri West,Western Suburbs,Jaslok Hospital,South Mumbai,Private,22.66,83.1,39.6
+Andheri West,Western Suburbs,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,10.2,44.1,19.0
+Andheri West,Western Suburbs,Fortis Hospital Mulund,Eastern Suburbs,Private,13.32,57.9,25.0
+Goregaon East,Western Suburbs,KEM Hospital,Central Mumbai,Public,24.85,94.7,44.7
+Goregaon East,Western Suburbs,Sion Hospital,Central Mumbai,Public,18.87,77.0,30.7
+Goregaon East,Western Suburbs,Nair Hospital,South Mumbai,Public,30.6,116.6,53.6
+Goregaon East,Western Suburbs,JJ Hospital,South Mumbai,Public,29.4,120.7,52.2
+Goregaon East,Western Suburbs,Cooper Hospital,Western Suburbs,Public,8.71,42.5,15.5
+Goregaon East,Western Suburbs,Lilavati Hospital,Western Suburbs,Private,17.21,65.4,29.1
+Goregaon East,Western Suburbs,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,6.72,32.5,11.6
+Goregaon East,Western Suburbs,P. D. Hinduja Hospital,Central Mumbai,Private,20.07,75.2,33.5
+Goregaon East,Western Suburbs,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,10.71,46.7,20.1
+Goregaon East,Western Suburbs,Breach Candy Hospital,South Mumbai,Private,28.48,99.9,47.9
+Goregaon East,Western Suburbs,Jaslok Hospital,South Mumbai,Private,30.86,120.8,56.6
+Goregaon East,Western Suburbs,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,11.5,52.0,21.7
+Goregaon East,Western Suburbs,Fortis Hospital Mulund,Eastern Suburbs,Private,11.25,48.1,18.0
+Malad West,Western Suburbs,KEM Hospital,Central Mumbai,Public,26.79,101.9,44.0
+Malad West,Western Suburbs,Sion Hospital,Central Mumbai,Public,23.32,100.4,39.1
+Malad West,Western Suburbs,Nair Hospital,South Mumbai,Public,32.06,124.3,49.7
+Malad West,Western Suburbs,JJ Hospital,South Mumbai,Public,35.5,141.5,57.6
+Malad West,Western Suburbs,Cooper Hospital,Western Suburbs,Public,12.13,49.2,19.4
+Malad West,Western Suburbs,Lilavati Hospital,Western Suburbs,Private,20.03,90.0,32.9
+Malad West,Western Suburbs,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,8.76,41.1,17.1
+Malad West,Western Suburbs,P. D. Hinduja Hospital,Central Mumbai,Private,22.0,90.1,36.5
+Malad West,Western Suburbs,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,13.51,61.2,22.5
+Malad West,Western Suburbs,Breach Candy Hospital,South Mumbai,Private,33.53,129.5,53.8
+Malad West,Western Suburbs,Jaslok Hospital,South Mumbai,Private,34.31,123.5,55.7
+Malad West,Western Suburbs,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,14.12,52.3,24.8
+Malad West,Western Suburbs,Fortis Hospital Mulund,Eastern Suburbs,Private,12.28,48.5,19.8
+Kandivali East,Western Suburbs,KEM Hospital,Central Mumbai,Public,31.65,140.6,56.8
+Kandivali East,Western Suburbs,Sion Hospital,Central Mumbai,Public,24.69,94.4,40.9
+Kandivali East,Western Suburbs,Nair Hospital,South Mumbai,Public,34.3,142.6,54.9
+Kandivali East,Western Suburbs,JJ Hospital,South Mumbai,Public,37.29,130.0,62.0
+Kandivali East,Western Suburbs,Cooper Hospital,Western Suburbs,Public,14.92,69.9,28.4
+Kandivali East,Western Suburbs,Lilavati Hospital,Western Suburbs,Private,23.37,101.7,41.6
+Kandivali East,Western Suburbs,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,11.72,45.5,19.2
+Kandivali East,Western Suburbs,P. D. Hinduja Hospital,Central Mumbai,Private,26.17,95.8,39.8
+Kandivali East,Western Suburbs,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,16.95,75.4,32.0
+Kandivali East,Western Suburbs,Breach Candy Hospital,South Mumbai,Private,36.74,141.2,59.2
+Kandivali East,Western Suburbs,Jaslok Hospital,South Mumbai,Private,37.32,152.9,60.9
+Kandivali East,Western Suburbs,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,14.95,60.5,28.1
+Kandivali East,Western Suburbs,Fortis Hospital Mulund,Eastern Suburbs,Private,11.28,47.9,19.1
+Borivali West,Western Suburbs,KEM Hospital,Central Mumbai,Public,35.72,148.8,57.1
+Borivali West,Western Suburbs,Sion Hospital,Central Mumbai,Public,28.45,104.1,44.7
+Borivali West,Western Suburbs,Nair Hospital,South Mumbai,Public,39.02,150.3,67.4
+Borivali West,Western Suburbs,JJ Hospital,South Mumbai,Public,39.61,137.2,67.1
+Borivali West,Western Suburbs,Cooper Hospital,Western Suburbs,Public,18.62,70.4,30.7
+Borivali West,Western Suburbs,Lilavati Hospital,Western Suburbs,Private,27.37,116.2,49.1
+Borivali West,Western Suburbs,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,15.39,61.5,25.8
+Borivali West,Western Suburbs,P. D. Hinduja Hospital,Central Mumbai,Private,30.57,131.6,50.6
+Borivali West,Western Suburbs,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,21.3,90.4,34.6
+Borivali West,Western Suburbs,Breach Candy Hospital,South Mumbai,Private,37.9,131.3,61.5
+Borivali West,Western Suburbs,Jaslok Hospital,South Mumbai,Private,38.4,158.1,63.1
+Borivali West,Western Suburbs,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,18.62,81.9,28.8
+Borivali West,Western Suburbs,Fortis Hospital Mulund,Eastern Suburbs,Private,15.05,61.3,28.1
+Ghatkopar West,Eastern Suburbs,KEM Hospital,Central Mumbai,Public,16.3,63.6,26.7
+Ghatkopar West,Eastern Suburbs,Sion Hospital,Central Mumbai,Public,10.21,42.8,16.9
+Ghatkopar West,Eastern Suburbs,Nair Hospital,South Mumbai,Public,21.78,84.9,36.4
+Ghatkopar West,Eastern Suburbs,JJ Hospital,South Mumbai,Public,21.04,71.8,35.6
+Ghatkopar West,Eastern Suburbs,Cooper Hospital,Western Suburbs,Public,11.2,42.6,20.6
+Ghatkopar West,Eastern Suburbs,Lilavati Hospital,Western Suburbs,Private,12.71,52.7,20.3
+Ghatkopar West,Eastern Suburbs,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,13.6,51.6,24.6
+Ghatkopar West,Eastern Suburbs,P. D. Hinduja Hospital,Central Mumbai,Private,12.34,47.9,19.6
+Ghatkopar West,Eastern Suburbs,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,9.7,43.3,17.1
+Ghatkopar West,Eastern Suburbs,Breach Candy Hospital,South Mumbai,Private,22.13,80.9,37.1
+Ghatkopar West,Eastern Suburbs,Jaslok Hospital,South Mumbai,Private,22.04,84.5,39.8
+Ghatkopar West,Eastern Suburbs,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,5.54,22.6,11.0
+Ghatkopar West,Eastern Suburbs,Fortis Hospital Mulund,Eastern Suburbs,Private,12.73,54.6,21.1
+Powai,Eastern Suburbs,KEM Hospital,Central Mumbai,Public,20.06,72.9,34.9
+Powai,Eastern Suburbs,Sion Hospital,Central Mumbai,Public,14.11,51.9,22.2
+Powai,Eastern Suburbs,Nair Hospital,South Mumbai,Public,24.59,100.0,41.4
+Powai,Eastern Suburbs,JJ Hospital,South Mumbai,Public,25.64,87.8,40.0
+Powai,Eastern Suburbs,Cooper Hospital,Western Suburbs,Public,9.99,40.9,17.9
+Powai,Eastern Suburbs,Lilavati Hospital,Western Suburbs,Private,15.12,62.2,25.2
+Powai,Eastern Suburbs,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,11.26,46.4,18.1
+Powai,Eastern Suburbs,P. D. Hinduja Hospital,Central Mumbai,Private,15.59,58.6,26.0
+Powai,Eastern Suburbs,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,10.24,39.2,16.9
+Powai,Eastern Suburbs,Breach Candy Hospital,South Mumbai,Private,25.78,98.5,41.4
+Powai,Eastern Suburbs,Jaslok Hospital,South Mumbai,Private,26.54,90.7,49.3
+Powai,Eastern Suburbs,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,1.55,8.1,3.8
+Powai,Eastern Suburbs,Fortis Hospital Mulund,Eastern Suburbs,Private,8.44,32.1,15.4
+Bhandup West,Eastern Suburbs,KEM Hospital,Central Mumbai,Public,25.1,93.9,39.2
+Bhandup West,Eastern Suburbs,Sion Hospital,Central Mumbai,Public,20.35,75.7,31.9
+Bhandup West,Eastern Suburbs,Nair Hospital,South Mumbai,Public,29.71,102.7,51.9
+Bhandup West,Eastern Suburbs,JJ Hospital,South Mumbai,Public,31.45,124.2,52.2
+Bhandup West,Eastern Suburbs,Cooper Hospital,Western Suburbs,Public,15.85,60.1,29.2
+Bhandup West,Eastern Suburbs,Lilavati Hospital,Western Suburbs,Private,20.51,75.8,33.9
+Bhandup West,Eastern Suburbs,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,15.77,58.3,29.2
+Bhandup West,Eastern Suburbs,P. D. Hinduja Hospital,Central Mumbai,Private,22.44,91.4,39.9
+Bhandup West,Eastern Suburbs,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,15.25,57.7,24.3
+Bhandup West,Eastern Suburbs,Breach Candy Hospital,South Mumbai,Private,33.36,131.2,56.3
+Bhandup West,Eastern Suburbs,Jaslok Hospital,South Mumbai,Private,31.95,114.9,51.8
+Bhandup West,Eastern Suburbs,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,5.3,23.2,9.5
+Bhandup West,Eastern Suburbs,Fortis Hospital Mulund,Eastern Suburbs,Private,2.23,10.9,5.1
+Mulund West,Eastern Suburbs,KEM Hospital,Central Mumbai,Public,28.56,107.9,47.1
+Mulund West,Eastern Suburbs,Sion Hospital,Central Mumbai,Public,24.82,99.9,38.0
+Mulund West,Eastern Suburbs,Nair Hospital,South Mumbai,Public,34.9,133.7,57.3
+Mulund West,Eastern Suburbs,JJ Hospital,South Mumbai,Public,35.76,124.4,65.8
+Mulund West,Eastern Suburbs,Cooper Hospital,Western Suburbs,Public,18.14,72.8,28.6
+Mulund West,Eastern Suburbs,Lilavati Hospital,Western Suburbs,Private,23.77,88.7,39.2
+Mulund West,Eastern Suburbs,Kokilaben Dhirubhai Ambani Hospital,Western Suburbs,Private,17.53,68.3,29.2
+Mulund West,Eastern Suburbs,P. D. Hinduja Hospital,Central Mumbai,Private,26.05,95.7,42.3
+Mulund West,Eastern Suburbs,Nanavati Max Super Speciality Hospital,Western Suburbs,Private,19.18,74.7,30.1
+Mulund West,Eastern Suburbs,Breach Candy Hospital,South Mumbai,Private,36.39,138.3,61.3
+Mulund West,Eastern Suburbs,Jaslok Hospital,South Mumbai,Private,35.88,125.1,65.3
+Mulund West,Eastern Suburbs,Dr. L. H. Hiranandani Hospital,Eastern Suburbs,Private,8.35,31.8,16.1
+Mulund West,Eastern Suburbs,Fortis Hospital Mulund,Eastern Suburbs,Private,1.84,9.2,4.2
